@@ -7,6 +7,7 @@ on:
   pull_request:
     branches:
       - main
+      - modal-only/0.6.1
   workflow_dispatch:
 
 # Read-only for every job that runs code from the checkout: an agent may land
