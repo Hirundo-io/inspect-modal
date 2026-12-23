@@ -13,6 +13,4 @@ inspect-docs:
       href: index.qmd
     - text: Providers
       contents:
-        - href: daytona.qmd
-        - href: e2b.qmd
         - href: modal.qmd

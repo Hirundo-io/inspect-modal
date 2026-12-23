@@ -25,7 +25,7 @@ make check
 make test
 
 # Run all tests, including integration tests
-# (requires real Modal/Daytona/E2B resources)
+# (requires real Modal resources)
 make test-all
 ```
 
